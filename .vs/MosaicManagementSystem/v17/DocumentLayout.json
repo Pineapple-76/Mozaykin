@@ -1,0 +1,960 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "H:\\\u0423\u041F 02.01\\\u041F\u0420\u041E\u0413\u0420\u0410\u041C\u041C\u0410\\MosaicManagementSystem\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{0A41DB36-9182-42D9-B58B-91259A7CE8D9}|MosaicManagementSystem.Tests\\MosaicManagementSystem.Tests.csproj|h:\\\u0443\u043F 02.01\\\u043F\u0440\u043E\u0433\u0440\u0430\u043C\u043C\u0430\\mosaicmanagementsystem\\mosaicmanagementsystem.tests\\partnersmoduletests.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{0A41DB36-9182-42D9-B58B-91259A7CE8D9}|MosaicManagementSystem.Tests\\MosaicManagementSystem.Tests.csproj|solutionrelative:mosaicmanagementsystem.tests\\partnersmoduletests.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8B8B327E-3DC0-4B1D-9411-DEBA84BD4F03}|MosaicManagementSystem\\MosaicManagementSystem.csproj|H:\\\u0423\u041F 02.01\\\u041F\u0420\u041E\u0413\u0420\u0410\u041C\u041C\u0410\\MosaicManagementSystem\\mosaicmanagementsystem\\forms\\partnersform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{8B8B327E-3DC0-4B1D-9411-DEBA84BD4F03}|MosaicManagementSystem\\MosaicManagementSystem.csproj|solutionrelative:mosaicmanagementsystem\\forms\\partnersform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8B8B327E-3DC0-4B1D-9411-DEBA84BD4F03}|MosaicManagementSystem\\MosaicManagementSystem.csproj|H:\\\u0423\u041F 02.01\\\u041F\u0420\u041E\u0413\u0420\u0410\u041C\u041C\u0410\\MosaicManagementSystem\\mosaicmanagementsystem\\forms\\partnersform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{8B8B327E-3DC0-4B1D-9411-DEBA84BD4F03}|MosaicManagementSystem\\MosaicManagementSystem.csproj|solutionrelative:mosaicmanagementsystem\\forms\\partnersform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8B8B327E-3DC0-4B1D-9411-DEBA84BD4F03}|MosaicManagementSystem\\MosaicManagementSystem.csproj|H:\\\u0423\u041F 02.01\\\u041F\u0420\u041E\u0413\u0420\u0410\u041C\u041C\u0410\\MosaicManagementSystem\\mosaicmanagementsystem\\forms\\partnereditform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{8B8B327E-3DC0-4B1D-9411-DEBA84BD4F03}|MosaicManagementSystem\\MosaicManagementSystem.csproj|solutionrelative:mosaicmanagementsystem\\forms\\partnereditform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8B8B327E-3DC0-4B1D-9411-DEBA84BD4F03}|MosaicManagementSystem\\MosaicManagementSystem.csproj|h:\\\u0443\u043F 02.01\\\u043F\u0440\u043E\u0433\u0440\u0430\u043C\u043C\u0430\\mosaicmanagementsystem\\mosaicmanagementsystem\\forms\\partnereditform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{8B8B327E-3DC0-4B1D-9411-DEBA84BD4F03}|MosaicManagementSystem\\MosaicManagementSystem.csproj|solutionrelative:mosaicmanagementsystem\\forms\\partnereditform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8B8B327E-3DC0-4B1D-9411-DEBA84BD4F03}|MosaicManagementSystem\\MosaicManagementSystem.csproj|H:\\\u0423\u041F 02.01\\\u041F\u0420\u041E\u0413\u0420\u0410\u041C\u041C\u0410\\MosaicManagementSystem\\mosaicmanagementsystem\\forms\\partnersform.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{8B8B327E-3DC0-4B1D-9411-DEBA84BD4F03}|MosaicManagementSystem\\MosaicManagementSystem.csproj|solutionrelative:mosaicmanagementsystem\\forms\\partnersform.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{00000000-0000-0000-0000-000000000000}|\u003CSolution\u003E|MosaicManagementSystem.Tests||{04B8AB82-A572-4FEF-95CE-5222444B6B64}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0A41DB36-9182-42D9-B58B-91259A7CE8D9}|MosaicManagementSystem.Tests\\MosaicManagementSystem.Tests.csproj|H:\\\u0423\u041F 02.01\\\u041F\u0420\u041E\u0413\u0420\u0410\u041C\u041C\u0410\\MosaicManagementSystem\\mosaicmanagementsystem.tests\\properties\\assemblyinfo.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{0A41DB36-9182-42D9-B58B-91259A7CE8D9}|MosaicManagementSystem.Tests\\MosaicManagementSystem.Tests.csproj|solutionrelative:mosaicmanagementsystem.tests\\properties\\assemblyinfo.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8B8B327E-3DC0-4B1D-9411-DEBA84BD4F03}|MosaicManagementSystem\\MosaicManagementSystem.csproj|H:\\\u0423\u041F 02.01\\\u041F\u0420\u041E\u0413\u0420\u0410\u041C\u041C\u0410\\MosaicManagementSystem\\mosaicmanagementsystem\\forms\\partnereditform.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{8B8B327E-3DC0-4B1D-9411-DEBA84BD4F03}|MosaicManagementSystem\\MosaicManagementSystem.csproj|solutionrelative:mosaicmanagementsystem\\forms\\partnereditform.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8B8B327E-3DC0-4B1D-9411-DEBA84BD4F03}|MosaicManagementSystem\\MosaicManagementSystem.csproj|H:\\\u0423\u041F 02.01\\\u041F\u0420\u041E\u0413\u0420\u0410\u041C\u041C\u0410\\MosaicManagementSystem\\mosaicmanagementsystem\\forms\\productionform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{8B8B327E-3DC0-4B1D-9411-DEBA84BD4F03}|MosaicManagementSystem\\MosaicManagementSystem.csproj|solutionrelative:mosaicmanagementsystem\\forms\\productionform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8B8B327E-3DC0-4B1D-9411-DEBA84BD4F03}|MosaicManagementSystem\\MosaicManagementSystem.csproj|H:\\\u0423\u041F 02.01\\\u041F\u0420\u041E\u0413\u0420\u0410\u041C\u041C\u0410\\MosaicManagementSystem\\mosaicmanagementsystem\\utilities\\pdfexporter.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{8B8B327E-3DC0-4B1D-9411-DEBA84BD4F03}|MosaicManagementSystem\\MosaicManagementSystem.csproj|solutionrelative:mosaicmanagementsystem\\utilities\\pdfexporter.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8B8B327E-3DC0-4B1D-9411-DEBA84BD4F03}|MosaicManagementSystem\\MosaicManagementSystem.csproj|H:\\\u0423\u041F 02.01\\\u041F\u0420\u041E\u0413\u0420\u0410\u041C\u041C\u0410\\MosaicManagementSystem\\mosaicmanagementsystem\\services\\productioncalculatorservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{8B8B327E-3DC0-4B1D-9411-DEBA84BD4F03}|MosaicManagementSystem\\MosaicManagementSystem.csproj|solutionrelative:mosaicmanagementsystem\\services\\productioncalculatorservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8B8B327E-3DC0-4B1D-9411-DEBA84BD4F03}|MosaicManagementSystem\\MosaicManagementSystem.csproj|H:\\\u0423\u041F 02.01\\\u041F\u0420\u041E\u0413\u0420\u0410\u041C\u041C\u0410\\MosaicManagementSystem\\mosaicmanagementsystem\\models\\user.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{8B8B327E-3DC0-4B1D-9411-DEBA84BD4F03}|MosaicManagementSystem\\MosaicManagementSystem.csproj|solutionrelative:mosaicmanagementsystem\\models\\user.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8B8B327E-3DC0-4B1D-9411-DEBA84BD4F03}|MosaicManagementSystem\\MosaicManagementSystem.csproj|H:\\\u0423\u041F 02.01\\\u041F\u0420\u041E\u0413\u0420\u0410\u041C\u041C\u0410\\MosaicManagementSystem\\mosaicmanagementsystem\\enums\\userrole.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{8B8B327E-3DC0-4B1D-9411-DEBA84BD4F03}|MosaicManagementSystem\\MosaicManagementSystem.csproj|solutionrelative:mosaicmanagementsystem\\enums\\userrole.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8B8B327E-3DC0-4B1D-9411-DEBA84BD4F03}|MosaicManagementSystem\\MosaicManagementSystem.csproj|H:\\\u0423\u041F 02.01\\\u041F\u0420\u041E\u0413\u0420\u0410\u041C\u041C\u0410\\MosaicManagementSystem\\mosaicmanagementsystem\\data\\databasehelper.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{8B8B327E-3DC0-4B1D-9411-DEBA84BD4F03}|MosaicManagementSystem\\MosaicManagementSystem.csproj|solutionrelative:mosaicmanagementsystem\\data\\databasehelper.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8B8B327E-3DC0-4B1D-9411-DEBA84BD4F03}|MosaicManagementSystem\\MosaicManagementSystem.csproj|H:\\\u0423\u041F 02.01\\\u041F\u0420\u041E\u0413\u0420\u0410\u041C\u041C\u0410\\MosaicManagementSystem\\mosaicmanagementsystem\\forms\\productioncalculatorform.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{8B8B327E-3DC0-4B1D-9411-DEBA84BD4F03}|MosaicManagementSystem\\MosaicManagementSystem.csproj|solutionrelative:mosaicmanagementsystem\\forms\\productioncalculatorform.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8B8B327E-3DC0-4B1D-9411-DEBA84BD4F03}|MosaicManagementSystem\\MosaicManagementSystem.csproj|H:\\\u0423\u041F 02.01\\\u041F\u0420\u041E\u0413\u0420\u0410\u041C\u041C\u0410\\MosaicManagementSystem\\mosaicmanagementsystem\\forms\\productioncalculatorform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{8B8B327E-3DC0-4B1D-9411-DEBA84BD4F03}|MosaicManagementSystem\\MosaicManagementSystem.csproj|solutionrelative:mosaicmanagementsystem\\forms\\productioncalculatorform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8B8B327E-3DC0-4B1D-9411-DEBA84BD4F03}|MosaicManagementSystem\\MosaicManagementSystem.csproj|H:\\\u0423\u041F 02.01\\\u041F\u0420\u041E\u0413\u0420\u0410\u041C\u041C\u0410\\MosaicManagementSystem\\mosaicmanagementsystem\\forms\\ordereditform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{8B8B327E-3DC0-4B1D-9411-DEBA84BD4F03}|MosaicManagementSystem\\MosaicManagementSystem.csproj|solutionrelative:mosaicmanagementsystem\\forms\\ordereditform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8B8B327E-3DC0-4B1D-9411-DEBA84BD4F03}|MosaicManagementSystem\\MosaicManagementSystem.csproj|H:\\\u0423\u041F 02.01\\\u041F\u0420\u041E\u0413\u0420\u0410\u041C\u041C\u0410\\MosaicManagementSystem\\mosaicmanagementsystem\\forms\\loginform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{8B8B327E-3DC0-4B1D-9411-DEBA84BD4F03}|MosaicManagementSystem\\MosaicManagementSystem.csproj|solutionrelative:mosaicmanagementsystem\\forms\\loginform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8B8B327E-3DC0-4B1D-9411-DEBA84BD4F03}|MosaicManagementSystem\\MosaicManagementSystem.csproj|H:\\\u0423\u041F 02.01\\\u041F\u0420\u041E\u0413\u0420\u0410\u041C\u041C\u0410\\MosaicManagementSystem\\mosaicmanagementsystem\\forms\\mainform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{8B8B327E-3DC0-4B1D-9411-DEBA84BD4F03}|MosaicManagementSystem\\MosaicManagementSystem.csproj|solutionrelative:mosaicmanagementsystem\\forms\\mainform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8B8B327E-3DC0-4B1D-9411-DEBA84BD4F03}|MosaicManagementSystem\\MosaicManagementSystem.csproj|H:\\\u0423\u041F 02.01\\\u041F\u0420\u041E\u0413\u0420\u0410\u041C\u041C\u0410\\MosaicManagementSystem\\mosaicmanagementsystem\\forms\\loginform.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{8B8B327E-3DC0-4B1D-9411-DEBA84BD4F03}|MosaicManagementSystem\\MosaicManagementSystem.csproj|solutionrelative:mosaicmanagementsystem\\forms\\loginform.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8B8B327E-3DC0-4B1D-9411-DEBA84BD4F03}|MosaicManagementSystem\\MosaicManagementSystem.csproj|H:\\\u0423\u041F 02.01\\\u041F\u0420\u041E\u0413\u0420\u0410\u041C\u041C\u0410\\MosaicManagementSystem\\mosaicmanagementsystem\\forms\\loginform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{8B8B327E-3DC0-4B1D-9411-DEBA84BD4F03}|MosaicManagementSystem\\MosaicManagementSystem.csproj|solutionrelative:mosaicmanagementsystem\\forms\\loginform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8B8B327E-3DC0-4B1D-9411-DEBA84BD4F03}|MosaicManagementSystem\\MosaicManagementSystem.csproj|H:\\\u0423\u041F 02.01\\\u041F\u0420\u041E\u0413\u0420\u0410\u041C\u041C\u0410\\MosaicManagementSystem\\mosaicmanagementsystem\\forms\\suppliersform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{8B8B327E-3DC0-4B1D-9411-DEBA84BD4F03}|MosaicManagementSystem\\MosaicManagementSystem.csproj|solutionrelative:mosaicmanagementsystem\\forms\\suppliersform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8B8B327E-3DC0-4B1D-9411-DEBA84BD4F03}|MosaicManagementSystem\\MosaicManagementSystem.csproj|H:\\\u0423\u041F 02.01\\\u041F\u0420\u041E\u0413\u0420\u0410\u041C\u041C\u0410\\MosaicManagementSystem\\mosaicmanagementsystem\\forms\\suppliersform.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{8B8B327E-3DC0-4B1D-9411-DEBA84BD4F03}|MosaicManagementSystem\\MosaicManagementSystem.csproj|solutionrelative:mosaicmanagementsystem\\forms\\suppliersform.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8B8B327E-3DC0-4B1D-9411-DEBA84BD4F03}|MosaicManagementSystem\\MosaicManagementSystem.csproj|H:\\\u0423\u041F 02.01\\\u041F\u0420\u041E\u0413\u0420\u0410\u041C\u041C\u0410\\MosaicManagementSystem\\mosaicmanagementsystem\\forms\\suppliersform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{8B8B327E-3DC0-4B1D-9411-DEBA84BD4F03}|MosaicManagementSystem\\MosaicManagementSystem.csproj|solutionrelative:mosaicmanagementsystem\\forms\\suppliersform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8B8B327E-3DC0-4B1D-9411-DEBA84BD4F03}|MosaicManagementSystem\\MosaicManagementSystem.csproj|H:\\\u0423\u041F 02.01\\\u041F\u0420\u041E\u0413\u0420\u0410\u041C\u041C\u0410\\MosaicManagementSystem\\mosaicmanagementsystem\\forms\\suppliereditform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{8B8B327E-3DC0-4B1D-9411-DEBA84BD4F03}|MosaicManagementSystem\\MosaicManagementSystem.csproj|solutionrelative:mosaicmanagementsystem\\forms\\suppliereditform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8B8B327E-3DC0-4B1D-9411-DEBA84BD4F03}|MosaicManagementSystem\\MosaicManagementSystem.csproj|H:\\\u0423\u041F 02.01\\\u041F\u0420\u041E\u0413\u0420\u0410\u041C\u041C\u0410\\MosaicManagementSystem\\mosaicmanagementsystem\\forms\\reportsform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{8B8B327E-3DC0-4B1D-9411-DEBA84BD4F03}|MosaicManagementSystem\\MosaicManagementSystem.csproj|solutionrelative:mosaicmanagementsystem\\forms\\reportsform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8B8B327E-3DC0-4B1D-9411-DEBA84BD4F03}|MosaicManagementSystem\\MosaicManagementSystem.csproj|H:\\\u0423\u041F 02.01\\\u041F\u0420\u041E\u0413\u0420\u0410\u041C\u041C\u0410\\MosaicManagementSystem\\mosaicmanagementsystem\\forms\\productiontaskform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{8B8B327E-3DC0-4B1D-9411-DEBA84BD4F03}|MosaicManagementSystem\\MosaicManagementSystem.csproj|solutionrelative:mosaicmanagementsystem\\forms\\productiontaskform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8B8B327E-3DC0-4B1D-9411-DEBA84BD4F03}|MosaicManagementSystem\\MosaicManagementSystem.csproj|H:\\\u0423\u041F 02.01\\\u041F\u0420\u041E\u0413\u0420\u0410\u041C\u041C\u0410\\MosaicManagementSystem\\mosaicmanagementsystem\\forms\\ordersform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{8B8B327E-3DC0-4B1D-9411-DEBA84BD4F03}|MosaicManagementSystem\\MosaicManagementSystem.csproj|solutionrelative:mosaicmanagementsystem\\forms\\ordersform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8B8B327E-3DC0-4B1D-9411-DEBA84BD4F03}|MosaicManagementSystem\\MosaicManagementSystem.csproj|H:\\\u0423\u041F 02.01\\\u041F\u0420\u041E\u0413\u0420\u0410\u041C\u041C\u0410\\MosaicManagementSystem\\mosaicmanagementsystem\\forms\\ordereditform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{8B8B327E-3DC0-4B1D-9411-DEBA84BD4F03}|MosaicManagementSystem\\MosaicManagementSystem.csproj|solutionrelative:mosaicmanagementsystem\\forms\\ordereditform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8B8B327E-3DC0-4B1D-9411-DEBA84BD4F03}|MosaicManagementSystem\\MosaicManagementSystem.csproj|H:\\\u0423\u041F 02.01\\\u041F\u0420\u041E\u0413\u0420\u0410\u041C\u041C\u0410\\MosaicManagementSystem\\mosaicmanagementsystem\\forms\\materialsuppliersform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{8B8B327E-3DC0-4B1D-9411-DEBA84BD4F03}|MosaicManagementSystem\\MosaicManagementSystem.csproj|solutionrelative:mosaicmanagementsystem\\forms\\materialsuppliersform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8B8B327E-3DC0-4B1D-9411-DEBA84BD4F03}|MosaicManagementSystem\\MosaicManagementSystem.csproj|H:\\\u0423\u041F 02.01\\\u041F\u0420\u041E\u0413\u0420\u0410\u041C\u041C\u0410\\MosaicManagementSystem\\mosaicmanagementsystem\\forms\\materialsform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{8B8B327E-3DC0-4B1D-9411-DEBA84BD4F03}|MosaicManagementSystem\\MosaicManagementSystem.csproj|solutionrelative:mosaicmanagementsystem\\forms\\materialsform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8B8B327E-3DC0-4B1D-9411-DEBA84BD4F03}|MosaicManagementSystem\\MosaicManagementSystem.csproj|H:\\\u0423\u041F 02.01\\\u041F\u0420\u041E\u0413\u0420\u0410\u041C\u041C\u0410\\MosaicManagementSystem\\mosaicmanagementsystem\\forms\\materialeditform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{8B8B327E-3DC0-4B1D-9411-DEBA84BD4F03}|MosaicManagementSystem\\MosaicManagementSystem.csproj|solutionrelative:mosaicmanagementsystem\\forms\\materialeditform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8B8B327E-3DC0-4B1D-9411-DEBA84BD4F03}|MosaicManagementSystem\\MosaicManagementSystem.csproj|H:\\\u0423\u041F 02.01\\\u041F\u0420\u041E\u0413\u0420\u0410\u041C\u041C\u0410\\MosaicManagementSystem\\mosaicmanagementsystem\\forms\\employeesform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{8B8B327E-3DC0-4B1D-9411-DEBA84BD4F03}|MosaicManagementSystem\\MosaicManagementSystem.csproj|solutionrelative:mosaicmanagementsystem\\forms\\employeesform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8B8B327E-3DC0-4B1D-9411-DEBA84BD4F03}|MosaicManagementSystem\\MosaicManagementSystem.csproj|H:\\\u0423\u041F 02.01\\\u041F\u0420\u041E\u0413\u0420\u0410\u041C\u041C\u0410\\MosaicManagementSystem\\mosaicmanagementsystem\\forms\\employeeeditform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{8B8B327E-3DC0-4B1D-9411-DEBA84BD4F03}|MosaicManagementSystem\\MosaicManagementSystem.csproj|solutionrelative:mosaicmanagementsystem\\forms\\employeeeditform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8B8B327E-3DC0-4B1D-9411-DEBA84BD4F03}|MosaicManagementSystem\\MosaicManagementSystem.csproj|H:\\\u0423\u041F 02.01\\\u041F\u0420\u041E\u0413\u0420\u0410\u041C\u041C\u0410\\MosaicManagementSystem\\mosaicmanagementsystem\\forms\\employeesform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{8B8B327E-3DC0-4B1D-9411-DEBA84BD4F03}|MosaicManagementSystem\\MosaicManagementSystem.csproj|solutionrelative:mosaicmanagementsystem\\forms\\employeesform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8B8B327E-3DC0-4B1D-9411-DEBA84BD4F03}|MosaicManagementSystem\\MosaicManagementSystem.csproj|H:\\\u0423\u041F 02.01\\\u041F\u0420\u041E\u0413\u0420\u0410\u041C\u041C\u0410\\MosaicManagementSystem\\mosaicmanagementsystem\\forms\\employeesform.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{8B8B327E-3DC0-4B1D-9411-DEBA84BD4F03}|MosaicManagementSystem\\MosaicManagementSystem.csproj|solutionrelative:mosaicmanagementsystem\\forms\\employeesform.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8B8B327E-3DC0-4B1D-9411-DEBA84BD4F03}|MosaicManagementSystem\\MosaicManagementSystem.csproj|H:\\\u0423\u041F 02.01\\\u041F\u0420\u041E\u0413\u0420\u0410\u041C\u041C\u0410\\MosaicManagementSystem\\mosaicmanagementsystem\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{8B8B327E-3DC0-4B1D-9411-DEBA84BD4F03}|MosaicManagementSystem\\MosaicManagementSystem.csproj|solutionrelative:mosaicmanagementsystem\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8B8B327E-3DC0-4B1D-9411-DEBA84BD4F03}|MosaicManagementSystem\\MosaicManagementSystem.csproj|H:\\\u0423\u041F 02.01\\\u041F\u0420\u041E\u0413\u0420\u0410\u041C\u041C\u0410\\MosaicManagementSystem\\mosaicmanagementsystem\\forms\\suppliereditform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{8B8B327E-3DC0-4B1D-9411-DEBA84BD4F03}|MosaicManagementSystem\\MosaicManagementSystem.csproj|solutionrelative:mosaicmanagementsystem\\forms\\suppliereditform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8B8B327E-3DC0-4B1D-9411-DEBA84BD4F03}|MosaicManagementSystem\\MosaicManagementSystem.csproj|H:\\\u0423\u041F 02.01\\\u041F\u0420\u041E\u0413\u0420\u0410\u041C\u041C\u0410\\MosaicManagementSystem\\mosaicmanagementsystem\\forms\\reportsform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{8B8B327E-3DC0-4B1D-9411-DEBA84BD4F03}|MosaicManagementSystem\\MosaicManagementSystem.csproj|solutionrelative:mosaicmanagementsystem\\forms\\reportsform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8B8B327E-3DC0-4B1D-9411-DEBA84BD4F03}|MosaicManagementSystem\\MosaicManagementSystem.csproj|H:\\\u0423\u041F 02.01\\\u041F\u0420\u041E\u0413\u0420\u0410\u041C\u041C\u0410\\MosaicManagementSystem\\mosaicmanagementsystem\\forms\\productiontaskform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{8B8B327E-3DC0-4B1D-9411-DEBA84BD4F03}|MosaicManagementSystem\\MosaicManagementSystem.csproj|solutionrelative:mosaicmanagementsystem\\forms\\productiontaskform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8B8B327E-3DC0-4B1D-9411-DEBA84BD4F03}|MosaicManagementSystem\\MosaicManagementSystem.csproj|H:\\\u0423\u041F 02.01\\\u041F\u0420\u041E\u0413\u0420\u0410\u041C\u041C\u0410\\MosaicManagementSystem\\mosaicmanagementsystem\\forms\\ordersform.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{8B8B327E-3DC0-4B1D-9411-DEBA84BD4F03}|MosaicManagementSystem\\MosaicManagementSystem.csproj|solutionrelative:mosaicmanagementsystem\\forms\\ordersform.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8B8B327E-3DC0-4B1D-9411-DEBA84BD4F03}|MosaicManagementSystem\\MosaicManagementSystem.csproj|H:\\\u0423\u041F 02.01\\\u041F\u0420\u041E\u0413\u0420\u0410\u041C\u041C\u0410\\MosaicManagementSystem\\mosaicmanagementsystem\\forms\\productionform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{8B8B327E-3DC0-4B1D-9411-DEBA84BD4F03}|MosaicManagementSystem\\MosaicManagementSystem.csproj|solutionrelative:mosaicmanagementsystem\\forms\\productionform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8B8B327E-3DC0-4B1D-9411-DEBA84BD4F03}|MosaicManagementSystem\\MosaicManagementSystem.csproj|H:\\\u0423\u041F 02.01\\\u041F\u0420\u041E\u0413\u0420\u0410\u041C\u041C\u0410\\MosaicManagementSystem\\mosaicmanagementsystem\\forms\\ordersform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{8B8B327E-3DC0-4B1D-9411-DEBA84BD4F03}|MosaicManagementSystem\\MosaicManagementSystem.csproj|solutionrelative:mosaicmanagementsystem\\forms\\ordersform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8B8B327E-3DC0-4B1D-9411-DEBA84BD4F03}|MosaicManagementSystem\\MosaicManagementSystem.csproj|H:\\\u0423\u041F 02.01\\\u041F\u0420\u041E\u0413\u0420\u0410\u041C\u041C\u0410\\MosaicManagementSystem\\mosaicmanagementsystem\\forms\\materialsuppliersform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{8B8B327E-3DC0-4B1D-9411-DEBA84BD4F03}|MosaicManagementSystem\\MosaicManagementSystem.csproj|solutionrelative:mosaicmanagementsystem\\forms\\materialsuppliersform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8B8B327E-3DC0-4B1D-9411-DEBA84BD4F03}|MosaicManagementSystem\\MosaicManagementSystem.csproj|H:\\\u0423\u041F 02.01\\\u041F\u0420\u041E\u0413\u0420\u0410\u041C\u041C\u0410\\MosaicManagementSystem\\mosaicmanagementsystem\\forms\\materialsform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{8B8B327E-3DC0-4B1D-9411-DEBA84BD4F03}|MosaicManagementSystem\\MosaicManagementSystem.csproj|solutionrelative:mosaicmanagementsystem\\forms\\materialsform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8B8B327E-3DC0-4B1D-9411-DEBA84BD4F03}|MosaicManagementSystem\\MosaicManagementSystem.csproj|H:\\\u0423\u041F 02.01\\\u041F\u0420\u041E\u0413\u0420\u0410\u041C\u041C\u0410\\MosaicManagementSystem\\mosaicmanagementsystem\\forms\\ordereditform.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{8B8B327E-3DC0-4B1D-9411-DEBA84BD4F03}|MosaicManagementSystem\\MosaicManagementSystem.csproj|solutionrelative:mosaicmanagementsystem\\forms\\ordereditform.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8B8B327E-3DC0-4B1D-9411-DEBA84BD4F03}|MosaicManagementSystem\\MosaicManagementSystem.csproj|H:\\\u0423\u041F 02.01\\\u041F\u0420\u041E\u0413\u0420\u0410\u041C\u041C\u0410\\MosaicManagementSystem\\mosaicmanagementsystem\\forms\\materialeditform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{8B8B327E-3DC0-4B1D-9411-DEBA84BD4F03}|MosaicManagementSystem\\MosaicManagementSystem.csproj|solutionrelative:mosaicmanagementsystem\\forms\\materialeditform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8B8B327E-3DC0-4B1D-9411-DEBA84BD4F03}|MosaicManagementSystem\\MosaicManagementSystem.csproj|H:\\\u0423\u041F 02.01\\\u041F\u0420\u041E\u0413\u0420\u0410\u041C\u041C\u0410\\MosaicManagementSystem\\mosaicmanagementsystem\\forms\\mainform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{8B8B327E-3DC0-4B1D-9411-DEBA84BD4F03}|MosaicManagementSystem\\MosaicManagementSystem.csproj|solutionrelative:mosaicmanagementsystem\\forms\\mainform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8B8B327E-3DC0-4B1D-9411-DEBA84BD4F03}|MosaicManagementSystem\\MosaicManagementSystem.csproj|H:\\\u0423\u041F 02.01\\\u041F\u0420\u041E\u0413\u0420\u0410\u041C\u041C\u0410\\MosaicManagementSystem\\mosaicmanagementsystem\\forms\\employeeeditform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{8B8B327E-3DC0-4B1D-9411-DEBA84BD4F03}|MosaicManagementSystem\\MosaicManagementSystem.csproj|solutionrelative:mosaicmanagementsystem\\forms\\employeeeditform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8B8B327E-3DC0-4B1D-9411-DEBA84BD4F03}|MosaicManagementSystem\\MosaicManagementSystem.csproj|H:\\\u0423\u041F 02.01\\\u041F\u0420\u041E\u0413\u0420\u0410\u041C\u041C\u0410\\MosaicManagementSystem\\mosaicmanagementsystem\\forms\\mainform.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{8B8B327E-3DC0-4B1D-9411-DEBA84BD4F03}|MosaicManagementSystem\\MosaicManagementSystem.csproj|solutionrelative:mosaicmanagementsystem\\forms\\mainform.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8B8B327E-3DC0-4B1D-9411-DEBA84BD4F03}|MosaicManagementSystem\\MosaicManagementSystem.csproj|H:\\\u0423\u041F 02.01\\\u041F\u0420\u041E\u0413\u0420\u0410\u041C\u041C\u0410\\MosaicManagementSystem\\mosaicmanagementsystem\\forms\\materialsform.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{8B8B327E-3DC0-4B1D-9411-DEBA84BD4F03}|MosaicManagementSystem\\MosaicManagementSystem.csproj|solutionrelative:mosaicmanagementsystem\\forms\\materialsform.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8B8B327E-3DC0-4B1D-9411-DEBA84BD4F03}|MosaicManagementSystem\\MosaicManagementSystem.csproj|H:\\\u0423\u041F 02.01\\\u041F\u0420\u041E\u0413\u0420\u0410\u041C\u041C\u0410\\MosaicManagementSystem\\mosaicmanagementsystem\\forms\\materialsuppliersform.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{8B8B327E-3DC0-4B1D-9411-DEBA84BD4F03}|MosaicManagementSystem\\MosaicManagementSystem.csproj|solutionrelative:mosaicmanagementsystem\\forms\\materialsuppliersform.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8B8B327E-3DC0-4B1D-9411-DEBA84BD4F03}|MosaicManagementSystem\\MosaicManagementSystem.csproj|H:\\\u0423\u041F 02.01\\\u041F\u0420\u041E\u0413\u0420\u0410\u041C\u041C\u0410\\MosaicManagementSystem\\mosaicmanagementsystem\\forms\\productiontaskform.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{8B8B327E-3DC0-4B1D-9411-DEBA84BD4F03}|MosaicManagementSystem\\MosaicManagementSystem.csproj|solutionrelative:mosaicmanagementsystem\\forms\\productiontaskform.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8B8B327E-3DC0-4B1D-9411-DEBA84BD4F03}|MosaicManagementSystem\\MosaicManagementSystem.csproj|H:\\\u0423\u041F 02.01\\\u041F\u0420\u041E\u0413\u0420\u0410\u041C\u041C\u0410\\MosaicManagementSystem\\mosaicmanagementsystem\\forms\\suppliereditform.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{8B8B327E-3DC0-4B1D-9411-DEBA84BD4F03}|MosaicManagementSystem\\MosaicManagementSystem.csproj|solutionrelative:mosaicmanagementsystem\\forms\\suppliereditform.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8B8B327E-3DC0-4B1D-9411-DEBA84BD4F03}|MosaicManagementSystem\\MosaicManagementSystem.csproj|H:\\\u0423\u041F 02.01\\\u041F\u0420\u041E\u0413\u0420\u0410\u041C\u041C\u0410\\MosaicManagementSystem\\mosaicmanagementsystem\\forms\\materialeditform.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{8B8B327E-3DC0-4B1D-9411-DEBA84BD4F03}|MosaicManagementSystem\\MosaicManagementSystem.csproj|solutionrelative:mosaicmanagementsystem\\forms\\materialeditform.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8B8B327E-3DC0-4B1D-9411-DEBA84BD4F03}|MosaicManagementSystem\\MosaicManagementSystem.csproj|H:\\\u0423\u041F 02.01\\\u041F\u0420\u041E\u0413\u0420\u0410\u041C\u041C\u0410\\MosaicManagementSystem\\mosaicmanagementsystem\\forms\\employeeeditform.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{8B8B327E-3DC0-4B1D-9411-DEBA84BD4F03}|MosaicManagementSystem\\MosaicManagementSystem.csproj|solutionrelative:mosaicmanagementsystem\\forms\\employeeeditform.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8B8B327E-3DC0-4B1D-9411-DEBA84BD4F03}|MosaicManagementSystem\\MosaicManagementSystem.csproj|H:\\\u0423\u041F 02.01\\\u041F\u0420\u041E\u0413\u0420\u0410\u041C\u041C\u0410\\MosaicManagementSystem\\mosaicmanagementsystem\\forms\\reportsform.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{8B8B327E-3DC0-4B1D-9411-DEBA84BD4F03}|MosaicManagementSystem\\MosaicManagementSystem.csproj|solutionrelative:mosaicmanagementsystem\\forms\\reportsform.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8B8B327E-3DC0-4B1D-9411-DEBA84BD4F03}|MosaicManagementSystem\\MosaicManagementSystem.csproj|H:\\\u0423\u041F 02.01\\\u041F\u0420\u041E\u0413\u0420\u0410\u041C\u041C\u0410\\MosaicManagementSystem\\mosaicmanagementsystem\\forms\\productionform.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{8B8B327E-3DC0-4B1D-9411-DEBA84BD4F03}|MosaicManagementSystem\\MosaicManagementSystem.csproj|solutionrelative:mosaicmanagementsystem\\forms\\productionform.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0A41DB36-9182-42D9-B58B-91259A7CE8D9}|MosaicManagementSystem.Tests\\MosaicManagementSystem.Tests.csproj|h:\\\u0443\u043F 02.01\\\u043F\u0440\u043E\u0433\u0440\u0430\u043C\u043C\u0430\\mosaicmanagementsystem\\mosaicmanagementsystem.tests\\||{B270807C-D8C6-49EB-8EBE-8E8D566637A1}|5e9a8ac2-4f34-4521-858f-4c248ba31532"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 1,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "PartnerEditForm.cs [\u041A\u043E\u043D\u0441\u0442\u0440\u0443\u043A\u0442\u043E\u0440]",
+              "DocumentMoniker": "H:\\\u0423\u041F 02.01\\\u041F\u0420\u041E\u0413\u0420\u0410\u041C\u041C\u0410\\MosaicManagementSystem\\MosaicManagementSystem\\Forms\\PartnerEditForm.cs",
+              "RelativeDocumentMoniker": "MosaicManagementSystem\\Forms\\PartnerEditForm.cs",
+              "ToolTip": "H:\\\u0423\u041F 02.01\\\u041F\u0420\u041E\u0413\u0420\u0410\u041C\u041C\u0410\\MosaicManagementSystem\\MosaicManagementSystem\\Forms\\PartnerEditForm.cs [\u041A\u043E\u043D\u0441\u0442\u0440\u0443\u043A\u0442\u043E\u0440]",
+              "RelativeToolTip": "MosaicManagementSystem\\Forms\\PartnerEditForm.cs [\u041A\u043E\u043D\u0441\u0442\u0440\u0443\u043A\u0442\u043E\u0440]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-19T07:41:31.308Z",
+              "EditorCaption": " [\u041A\u043E\u043D\u0441\u0442\u0440\u0443\u043A\u0442\u043E\u0440]"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "PartnersModuleTests.cs",
+              "DocumentMoniker": "H:\\\u0423\u041F 02.01\\\u041F\u0420\u041E\u0413\u0420\u0410\u041C\u041C\u0410\\MosaicManagementSystem\\MosaicManagementSystem.Tests\\PartnersModuleTests.cs",
+              "RelativeDocumentMoniker": "MosaicManagementSystem.Tests\\PartnersModuleTests.cs",
+              "ToolTip": "H:\\\u0423\u041F 02.01\\\u041F\u0420\u041E\u0413\u0420\u0410\u041C\u041C\u0410\\MosaicManagementSystem\\MosaicManagementSystem.Tests\\PartnersModuleTests.cs",
+              "RelativeToolTip": "MosaicManagementSystem.Tests\\PartnersModuleTests.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA0AAAAYAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-19T07:40:14.063Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "PartnersForm.Designer.cs",
+              "DocumentMoniker": "H:\\\u0423\u041F 02.01\\\u041F\u0420\u041E\u0413\u0420\u0410\u041C\u041C\u0410\\MosaicManagementSystem\\MosaicManagementSystem\\Forms\\PartnersForm.Designer.cs",
+              "RelativeDocumentMoniker": "MosaicManagementSystem\\Forms\\PartnersForm.Designer.cs",
+              "ToolTip": "H:\\\u0423\u041F 02.01\\\u041F\u0420\u041E\u0413\u0420\u0410\u041C\u041C\u0410\\MosaicManagementSystem\\MosaicManagementSystem\\Forms\\PartnersForm.Designer.cs",
+              "RelativeToolTip": "MosaicManagementSystem\\Forms\\PartnersForm.Designer.cs",
+              "ViewState": "AgIAAKAAAAAAAAAAAADwv84AAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-17T07:59:55.404Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "PdfExporter.cs",
+              "DocumentMoniker": "H:\\\u0423\u041F 02.01\\\u041F\u0420\u041E\u0413\u0420\u0410\u041C\u041C\u0410\\MosaicManagementSystem\\MosaicManagementSystem\\Utilities\\PdfExporter.cs",
+              "RelativeDocumentMoniker": "MosaicManagementSystem\\Utilities\\PdfExporter.cs",
+              "ToolTip": "H:\\\u0423\u041F 02.01\\\u041F\u0420\u041E\u0413\u0420\u0410\u041C\u041C\u0410\\MosaicManagementSystem\\MosaicManagementSystem\\Utilities\\PdfExporter.cs",
+              "RelativeToolTip": "MosaicManagementSystem\\Utilities\\PdfExporter.cs",
+              "ViewState": "AgIAAG8AAAAAAAAAAAAswIoAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-17T07:42:29.714Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "PartnerEditForm.cs",
+              "DocumentMoniker": "H:\\\u0423\u041F 02.01\\\u041F\u0420\u041E\u0413\u0420\u0410\u041C\u041C\u0410\\MosaicManagementSystem\\MosaicManagementSystem\\Forms\\PartnerEditForm.cs",
+              "RelativeDocumentMoniker": "MosaicManagementSystem\\Forms\\PartnerEditForm.cs",
+              "ToolTip": "H:\\\u0423\u041F 02.01\\\u041F\u0420\u041E\u0413\u0420\u0410\u041C\u041C\u0410\\MosaicManagementSystem\\MosaicManagementSystem\\Forms\\PartnerEditForm.cs",
+              "RelativeToolTip": "MosaicManagementSystem\\Forms\\PartnerEditForm.cs",
+              "ViewState": "AgIAAMIAAAAAAAAAAAAIwNcAAAASAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-18T08:58:27.155Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "PartnersForm.cs [\u041A\u043E\u043D\u0441\u0442\u0440\u0443\u043A\u0442\u043E\u0440]",
+              "DocumentMoniker": "H:\\\u0423\u041F 02.01\\\u041F\u0420\u041E\u0413\u0420\u0410\u041C\u041C\u0410\\MosaicManagementSystem\\MosaicManagementSystem\\Forms\\PartnersForm.cs",
+              "RelativeDocumentMoniker": "MosaicManagementSystem\\Forms\\PartnersForm.cs",
+              "ToolTip": "H:\\\u0423\u041F 02.01\\\u041F\u0420\u041E\u0413\u0420\u0410\u041C\u041C\u0410\\MosaicManagementSystem\\MosaicManagementSystem\\Forms\\PartnersForm.cs [\u041A\u043E\u043D\u0441\u0442\u0440\u0443\u043A\u0442\u043E\u0440]",
+              "RelativeToolTip": "MosaicManagementSystem\\Forms\\PartnersForm.cs [\u041A\u043E\u043D\u0441\u0442\u0440\u0443\u043A\u0442\u043E\u0440]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-17T07:47:36.333Z",
+              "EditorCaption": " [\u041A\u043E\u043D\u0441\u0442\u0440\u0443\u043A\u0442\u043E\u0440]"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "AssemblyInfo.cs",
+              "DocumentMoniker": "H:\\\u0423\u041F 02.01\\\u041F\u0420\u041E\u0413\u0420\u0410\u041C\u041C\u0410\\MosaicManagementSystem\\MosaicManagementSystem.Tests\\Properties\\AssemblyInfo.cs",
+              "RelativeDocumentMoniker": "MosaicManagementSystem.Tests\\Properties\\AssemblyInfo.cs",
+              "ToolTip": "H:\\\u0423\u041F 02.01\\\u041F\u0420\u041E\u0413\u0420\u0410\u041C\u041C\u0410\\MosaicManagementSystem\\MosaicManagementSystem.Tests\\Properties\\AssemblyInfo.cs",
+              "RelativeToolTip": "MosaicManagementSystem.Tests\\Properties\\AssemblyInfo.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-19T07:33:03.01Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "PartnersForm.cs",
+              "DocumentMoniker": "H:\\\u0423\u041F 02.01\\\u041F\u0420\u041E\u0413\u0420\u0410\u041C\u041C\u0410\\MosaicManagementSystem\\MosaicManagementSystem\\Forms\\PartnersForm.cs",
+              "RelativeDocumentMoniker": "MosaicManagementSystem\\Forms\\PartnersForm.cs",
+              "ToolTip": "H:\\\u0423\u041F 02.01\\\u041F\u0420\u041E\u0413\u0420\u0410\u041C\u041C\u0410\\MosaicManagementSystem\\MosaicManagementSystem\\Forms\\PartnersForm.cs",
+              "RelativeToolTip": "MosaicManagementSystem\\Forms\\PartnersForm.cs",
+              "ViewState": "AgIAAOcAAAAAAAAAAAAiwP4AAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-17T07:47:40.962Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "ProductionCalculatorService.cs",
+              "DocumentMoniker": "H:\\\u0423\u041F 02.01\\\u041F\u0420\u041E\u0413\u0420\u0410\u041C\u041C\u0410\\MosaicManagementSystem\\MosaicManagementSystem\\Services\\ProductionCalculatorService.cs",
+              "RelativeDocumentMoniker": "MosaicManagementSystem\\Services\\ProductionCalculatorService.cs",
+              "ToolTip": "H:\\\u0423\u041F 02.01\\\u041F\u0420\u041E\u0413\u0420\u0410\u041C\u041C\u0410\\MosaicManagementSystem\\MosaicManagementSystem\\Services\\ProductionCalculatorService.cs",
+              "RelativeToolTip": "MosaicManagementSystem\\Services\\ProductionCalculatorService.cs",
+              "ViewState": "AgIAADoAAAAAAAAAAAAAwF4AAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-17T12:04:22.209Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "MosaicManagementSystem.Tests",
+              "DocumentMoniker": "H:\\\u0423\u041F 02.01\\\u041F\u0420\u041E\u0413\u0420\u0410\u041C\u041C\u0410\\MosaicManagementSystem\\MosaicManagementSystem.Tests\\MosaicManagementSystem.Tests.csproj",
+              "RelativeDocumentMoniker": "MosaicManagementSystem.Tests\\MosaicManagementSystem.Tests.csproj",
+              "ToolTip": "H:\\\u0423\u041F 02.01\\\u041F\u0420\u041E\u0413\u0420\u0410\u041C\u041C\u0410\\MosaicManagementSystem\\MosaicManagementSystem.Tests\\MosaicManagementSystem.Tests.csproj",
+              "RelativeToolTip": "MosaicManagementSystem.Tests\\MosaicManagementSystem.Tests.csproj",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001001|",
+              "WhenOpened": "2025-11-19T07:33:10.642Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{cce594b6-0c39-4442-ba28-10c64ac7e89f}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "ProductionForm.cs [\u041A\u043E\u043D\u0441\u0442\u0440\u0443\u043A\u0442\u043E\u0440]",
+              "DocumentMoniker": "H:\\\u0423\u041F 02.01\\\u041F\u0420\u041E\u0413\u0420\u0410\u041C\u041C\u0410\\MosaicManagementSystem\\MosaicManagementSystem\\Forms\\ProductionForm.cs",
+              "RelativeDocumentMoniker": "MosaicManagementSystem\\Forms\\ProductionForm.cs",
+              "ToolTip": "H:\\\u0423\u041F 02.01\\\u041F\u0420\u041E\u0413\u0420\u0410\u041C\u041C\u0410\\MosaicManagementSystem\\MosaicManagementSystem\\Forms\\ProductionForm.cs [\u041A\u043E\u043D\u0441\u0442\u0440\u0443\u043A\u0442\u043E\u0440]",
+              "RelativeToolTip": "MosaicManagementSystem\\Forms\\ProductionForm.cs [\u041A\u043E\u043D\u0441\u0442\u0440\u0443\u043A\u0442\u043E\u0440]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-17T09:54:47.57Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "PartnerEditForm.Designer.cs",
+              "DocumentMoniker": "H:\\\u0423\u041F 02.01\\\u041F\u0420\u041E\u0413\u0420\u0410\u041C\u041C\u0410\\MosaicManagementSystem\\MosaicManagementSystem\\Forms\\PartnerEditForm.Designer.cs",
+              "RelativeDocumentMoniker": "MosaicManagementSystem\\Forms\\PartnerEditForm.Designer.cs",
+              "ToolTip": "H:\\\u0423\u041F 02.01\\\u041F\u0420\u041E\u0413\u0420\u0410\u041C\u041C\u0410\\MosaicManagementSystem\\MosaicManagementSystem\\Forms\\PartnerEditForm.Designer.cs",
+              "RelativeToolTip": "MosaicManagementSystem\\Forms\\PartnerEditForm.Designer.cs",
+              "ViewState": "AgIAAAcAAAAAAAAAAAAswCUBAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-18T08:56:17.774Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "User.cs",
+              "DocumentMoniker": "H:\\\u0423\u041F 02.01\\\u041F\u0420\u041E\u0413\u0420\u0410\u041C\u041C\u0410\\MosaicManagementSystem\\MosaicManagementSystem\\Models\\User.cs",
+              "RelativeDocumentMoniker": "MosaicManagementSystem\\Models\\User.cs",
+              "ToolTip": "H:\\\u0423\u041F 02.01\\\u041F\u0420\u041E\u0413\u0420\u0410\u041C\u041C\u0410\\MosaicManagementSystem\\MosaicManagementSystem\\Models\\User.cs",
+              "RelativeToolTip": "MosaicManagementSystem\\Models\\User.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA4AAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-17T08:18:18.46Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "UserRole.cs",
+              "DocumentMoniker": "H:\\\u0423\u041F 02.01\\\u041F\u0420\u041E\u0413\u0420\u0410\u041C\u041C\u0410\\MosaicManagementSystem\\MosaicManagementSystem\\Enums\\UserRole.cs",
+              "RelativeDocumentMoniker": "MosaicManagementSystem\\Enums\\UserRole.cs",
+              "ToolTip": "H:\\\u0423\u041F 02.01\\\u041F\u0420\u041E\u0413\u0420\u0410\u041C\u041C\u0410\\MosaicManagementSystem\\MosaicManagementSystem\\Enums\\UserRole.cs",
+              "RelativeToolTip": "MosaicManagementSystem\\Enums\\UserRole.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-17T08:18:04.425Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 14,
+              "Title": "DatabaseHelper.cs",
+              "DocumentMoniker": "H:\\\u0423\u041F 02.01\\\u041F\u0420\u041E\u0413\u0420\u0410\u041C\u041C\u0410\\MosaicManagementSystem\\MosaicManagementSystem\\Data\\DatabaseHelper.cs",
+              "RelativeDocumentMoniker": "MosaicManagementSystem\\Data\\DatabaseHelper.cs",
+              "ToolTip": "H:\\\u0423\u041F 02.01\\\u041F\u0420\u041E\u0413\u0420\u0410\u041C\u041C\u0410\\MosaicManagementSystem\\MosaicManagementSystem\\Data\\DatabaseHelper.cs",
+              "RelativeToolTip": "MosaicManagementSystem\\Data\\DatabaseHelper.cs",
+              "ViewState": "AgIAADUAAAAAAAAAAAAwwFQAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-17T07:41:46.82Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 16,
+              "Title": "ProductionCalculatorForm.cs",
+              "DocumentMoniker": "H:\\\u0423\u041F 02.01\\\u041F\u0420\u041E\u0413\u0420\u0410\u041C\u041C\u0410\\MosaicManagementSystem\\MosaicManagementSystem\\Forms\\ProductionCalculatorForm.cs",
+              "RelativeDocumentMoniker": "MosaicManagementSystem\\Forms\\ProductionCalculatorForm.cs",
+              "ToolTip": "H:\\\u0423\u041F 02.01\\\u041F\u0420\u041E\u0413\u0420\u0410\u041C\u041C\u0410\\MosaicManagementSystem\\MosaicManagementSystem\\Forms\\ProductionCalculatorForm.cs",
+              "RelativeToolTip": "MosaicManagementSystem\\Forms\\ProductionCalculatorForm.cs",
+              "ViewState": "AgIAAGoAAAAAAAAAAAAswJEAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-17T12:13:01.821Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 15,
+              "Title": "ProductionCalculatorForm.Designer.cs",
+              "DocumentMoniker": "H:\\\u0423\u041F 02.01\\\u041F\u0420\u041E\u0413\u0420\u0410\u041C\u041C\u0410\\MosaicManagementSystem\\MosaicManagementSystem\\Forms\\ProductionCalculatorForm.Designer.cs",
+              "RelativeDocumentMoniker": "MosaicManagementSystem\\Forms\\ProductionCalculatorForm.Designer.cs",
+              "ToolTip": "H:\\\u0423\u041F 02.01\\\u041F\u0420\u041E\u0413\u0420\u0410\u041C\u041C\u0410\\MosaicManagementSystem\\MosaicManagementSystem\\Forms\\ProductionCalculatorForm.Designer.cs",
+              "RelativeToolTip": "MosaicManagementSystem\\Forms\\ProductionCalculatorForm.Designer.cs",
+              "ViewState": "AgIAAFIBAAAAAAAAAADwv3kBAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-17T12:13:09.781Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 17,
+              "Title": "OrderEditForm.cs",
+              "DocumentMoniker": "H:\\\u0423\u041F 02.01\\\u041F\u0420\u041E\u0413\u0420\u0410\u041C\u041C\u0410\\MosaicManagementSystem\\MosaicManagementSystem\\Forms\\OrderEditForm.cs",
+              "RelativeDocumentMoniker": "MosaicManagementSystem\\Forms\\OrderEditForm.cs",
+              "ToolTip": "H:\\\u0423\u041F 02.01\\\u041F\u0420\u041E\u0413\u0420\u0410\u041C\u041C\u0410\\MosaicManagementSystem\\MosaicManagementSystem\\Forms\\OrderEditForm.cs",
+              "RelativeToolTip": "MosaicManagementSystem\\Forms\\OrderEditForm.cs",
+              "ViewState": "AgIAAB8AAAAAAAAAAAAUwDUAAAAuAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-17T10:30:34.873Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 23,
+              "Title": "SuppliersForm.Designer.cs",
+              "DocumentMoniker": "H:\\\u0423\u041F 02.01\\\u041F\u0420\u041E\u0413\u0420\u0410\u041C\u041C\u0410\\MosaicManagementSystem\\MosaicManagementSystem\\Forms\\SuppliersForm.Designer.cs",
+              "RelativeDocumentMoniker": "MosaicManagementSystem\\Forms\\SuppliersForm.Designer.cs",
+              "ToolTip": "H:\\\u0423\u041F 02.01\\\u041F\u0420\u041E\u0413\u0420\u0410\u041C\u041C\u0410\\MosaicManagementSystem\\MosaicManagementSystem\\Forms\\SuppliersForm.Designer.cs",
+              "RelativeToolTip": "MosaicManagementSystem\\Forms\\SuppliersForm.Designer.cs",
+              "ViewState": "AgIAAEcAAAAAAAAAAADgv7gAAAAlAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-17T09:55:14.263Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 22,
+              "Title": "SuppliersForm.cs",
+              "DocumentMoniker": "H:\\\u0423\u041F 02.01\\\u041F\u0420\u041E\u0413\u0420\u0410\u041C\u041C\u0410\\MosaicManagementSystem\\MosaicManagementSystem\\Forms\\SuppliersForm.cs",
+              "RelativeDocumentMoniker": "MosaicManagementSystem\\Forms\\SuppliersForm.cs",
+              "ToolTip": "H:\\\u0423\u041F 02.01\\\u041F\u0420\u041E\u0413\u0420\u0410\u041C\u041C\u0410\\MosaicManagementSystem\\MosaicManagementSystem\\Forms\\SuppliersForm.cs",
+              "RelativeToolTip": "MosaicManagementSystem\\Forms\\SuppliersForm.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAG8AAAAIAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-17T09:54:34.893Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 21,
+              "Title": "LoginForm.cs",
+              "DocumentMoniker": "H:\\\u0423\u041F 02.01\\\u041F\u0420\u041E\u0413\u0420\u0410\u041C\u041C\u0410\\MosaicManagementSystem\\MosaicManagementSystem\\Forms\\LoginForm.cs",
+              "RelativeDocumentMoniker": "MosaicManagementSystem\\Forms\\LoginForm.cs",
+              "ToolTip": "H:\\\u0423\u041F 02.01\\\u041F\u0420\u041E\u0413\u0420\u0410\u041C\u041C\u0410\\MosaicManagementSystem\\MosaicManagementSystem\\Forms\\LoginForm.cs",
+              "RelativeToolTip": "MosaicManagementSystem\\Forms\\LoginForm.cs",
+              "ViewState": "AgIAADgAAAAAAAAAAADwv0wAAAAQAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-17T07:20:53.453Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 19,
+              "Title": "MainForm.cs [\u041A\u043E\u043D\u0441\u0442\u0440\u0443\u043A\u0442\u043E\u0440]",
+              "DocumentMoniker": "H:\\\u0423\u041F 02.01\\\u041F\u0420\u041E\u0413\u0420\u0410\u041C\u041C\u0410\\MosaicManagementSystem\\MosaicManagementSystem\\Forms\\MainForm.cs",
+              "RelativeDocumentMoniker": "MosaicManagementSystem\\Forms\\MainForm.cs",
+              "ToolTip": "H:\\\u0423\u041F 02.01\\\u041F\u0420\u041E\u0413\u0420\u0410\u041C\u041C\u0410\\MosaicManagementSystem\\MosaicManagementSystem\\Forms\\MainForm.cs [\u041A\u043E\u043D\u0441\u0442\u0440\u0443\u043A\u0442\u043E\u0440]",
+              "RelativeToolTip": "MosaicManagementSystem\\Forms\\MainForm.cs [\u041A\u043E\u043D\u0441\u0442\u0440\u0443\u043A\u0442\u043E\u0440]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-17T07:47:06.504Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 18,
+              "Title": "LoginForm.cs [\u041A\u043E\u043D\u0441\u0442\u0440\u0443\u043A\u0442\u043E\u0440]",
+              "DocumentMoniker": "H:\\\u0423\u041F 02.01\\\u041F\u0420\u041E\u0413\u0420\u0410\u041C\u041C\u0410\\MosaicManagementSystem\\MosaicManagementSystem\\Forms\\LoginForm.cs",
+              "RelativeDocumentMoniker": "MosaicManagementSystem\\Forms\\LoginForm.cs",
+              "ToolTip": "H:\\\u0423\u041F 02.01\\\u041F\u0420\u041E\u0413\u0420\u0410\u041C\u041C\u0410\\MosaicManagementSystem\\MosaicManagementSystem\\Forms\\LoginForm.cs [\u041A\u043E\u043D\u0441\u0442\u0440\u0443\u043A\u0442\u043E\u0440]",
+              "RelativeToolTip": "MosaicManagementSystem\\Forms\\LoginForm.cs [\u041A\u043E\u043D\u0441\u0442\u0440\u0443\u043A\u0442\u043E\u0440]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-17T07:20:24.857Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 20,
+              "Title": "LoginForm.Designer.cs",
+              "DocumentMoniker": "H:\\\u0423\u041F 02.01\\\u041F\u0420\u041E\u0413\u0420\u0410\u041C\u041C\u0410\\MosaicManagementSystem\\MosaicManagementSystem\\Forms\\LoginForm.Designer.cs",
+              "RelativeDocumentMoniker": "MosaicManagementSystem\\Forms\\LoginForm.Designer.cs",
+              "ToolTip": "H:\\\u0423\u041F 02.01\\\u041F\u0420\u041E\u0413\u0420\u0410\u041C\u041C\u0410\\MosaicManagementSystem\\MosaicManagementSystem\\Forms\\LoginForm.Designer.cs",
+              "RelativeToolTip": "MosaicManagementSystem\\Forms\\LoginForm.Designer.cs",
+              "ViewState": "AgIAAHAAAAAAAAAAAADwv6YAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-17T07:30:35.189Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 24,
+              "Title": "SuppliersForm.cs [\u041A\u043E\u043D\u0441\u0442\u0440\u0443\u043A\u0442\u043E\u0440]",
+              "DocumentMoniker": "H:\\\u0423\u041F 02.01\\\u041F\u0420\u041E\u0413\u0420\u0410\u041C\u041C\u0410\\MosaicManagementSystem\\MosaicManagementSystem\\Forms\\SuppliersForm.cs",
+              "RelativeDocumentMoniker": "MosaicManagementSystem\\Forms\\SuppliersForm.cs",
+              "ToolTip": "H:\\\u0423\u041F 02.01\\\u041F\u0420\u041E\u0413\u0420\u0410\u041C\u041C\u0410\\MosaicManagementSystem\\MosaicManagementSystem\\Forms\\SuppliersForm.cs [\u041A\u043E\u043D\u0441\u0442\u0440\u0443\u043A\u0442\u043E\u0440]",
+              "RelativeToolTip": "MosaicManagementSystem\\Forms\\SuppliersForm.cs [\u041A\u043E\u043D\u0441\u0442\u0440\u0443\u043A\u0442\u043E\u0440]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-17T09:54:33.831Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 25,
+              "Title": "SupplierEditForm.cs [\u041A\u043E\u043D\u0441\u0442\u0440\u0443\u043A\u0442\u043E\u0440]",
+              "DocumentMoniker": "H:\\\u0423\u041F 02.01\\\u041F\u0420\u041E\u0413\u0420\u0410\u041C\u041C\u0410\\MosaicManagementSystem\\MosaicManagementSystem\\Forms\\SupplierEditForm.cs",
+              "RelativeDocumentMoniker": "MosaicManagementSystem\\Forms\\SupplierEditForm.cs",
+              "ToolTip": "H:\\\u0423\u041F 02.01\\\u041F\u0420\u041E\u0413\u0420\u0410\u041C\u041C\u0410\\MosaicManagementSystem\\MosaicManagementSystem\\Forms\\SupplierEditForm.cs [\u041A\u043E\u043D\u0441\u0442\u0440\u0443\u043A\u0442\u043E\u0440]",
+              "RelativeToolTip": "MosaicManagementSystem\\Forms\\SupplierEditForm.cs [\u041A\u043E\u043D\u0441\u0442\u0440\u0443\u043A\u0442\u043E\u0440]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-17T10:00:34.058Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 26,
+              "Title": "ReportsForm.cs [\u041A\u043E\u043D\u0441\u0442\u0440\u0443\u043A\u0442\u043E\u0440]",
+              "DocumentMoniker": "H:\\\u0423\u041F 02.01\\\u041F\u0420\u041E\u0413\u0420\u0410\u041C\u041C\u0410\\MosaicManagementSystem\\MosaicManagementSystem\\Forms\\ReportsForm.cs",
+              "RelativeDocumentMoniker": "MosaicManagementSystem\\Forms\\ReportsForm.cs",
+              "ToolTip": "H:\\\u0423\u041F 02.01\\\u041F\u0420\u041E\u0413\u0420\u0410\u041C\u041C\u0410\\MosaicManagementSystem\\MosaicManagementSystem\\Forms\\ReportsForm.cs [\u041A\u043E\u043D\u0441\u0442\u0440\u0443\u043A\u0442\u043E\u0440]",
+              "RelativeToolTip": "MosaicManagementSystem\\Forms\\ReportsForm.cs [\u041A\u043E\u043D\u0441\u0442\u0440\u0443\u043A\u0442\u043E\u0440]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-17T09:55:02.998Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 27,
+              "Title": "ProductionTaskForm.cs [\u041A\u043E\u043D\u0441\u0442\u0440\u0443\u043A\u0442\u043E\u0440]",
+              "DocumentMoniker": "H:\\\u0423\u041F 02.01\\\u041F\u0420\u041E\u0413\u0420\u0410\u041C\u041C\u0410\\MosaicManagementSystem\\MosaicManagementSystem\\Forms\\ProductionTaskForm.cs",
+              "RelativeDocumentMoniker": "MosaicManagementSystem\\Forms\\ProductionTaskForm.cs",
+              "ToolTip": "H:\\\u0423\u041F 02.01\\\u041F\u0420\u041E\u0413\u0420\u0410\u041C\u041C\u0410\\MosaicManagementSystem\\MosaicManagementSystem\\Forms\\ProductionTaskForm.cs [\u041A\u043E\u043D\u0441\u0442\u0440\u0443\u043A\u0442\u043E\u0440]",
+              "RelativeToolTip": "MosaicManagementSystem\\Forms\\ProductionTaskForm.cs [\u041A\u043E\u043D\u0441\u0442\u0440\u0443\u043A\u0442\u043E\u0440]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-17T10:01:07.613Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 28,
+              "Title": "OrdersForm.cs [\u041A\u043E\u043D\u0441\u0442\u0440\u0443\u043A\u0442\u043E\u0440]",
+              "DocumentMoniker": "H:\\\u0423\u041F 02.01\\\u041F\u0420\u041E\u0413\u0420\u0410\u041C\u041C\u0410\\MosaicManagementSystem\\MosaicManagementSystem\\Forms\\OrdersForm.cs",
+              "RelativeDocumentMoniker": "MosaicManagementSystem\\Forms\\OrdersForm.cs",
+              "ToolTip": "H:\\\u0423\u041F 02.01\\\u041F\u0420\u041E\u0413\u0420\u0410\u041C\u041C\u0410\\MosaicManagementSystem\\MosaicManagementSystem\\Forms\\OrdersForm.cs [\u041A\u043E\u043D\u0441\u0442\u0440\u0443\u043A\u0442\u043E\u0440]",
+              "RelativeToolTip": "MosaicManagementSystem\\Forms\\OrdersForm.cs [\u041A\u043E\u043D\u0441\u0442\u0440\u0443\u043A\u0442\u043E\u0440]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-17T07:56:42.328Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 29,
+              "Title": "OrderEditForm.cs [\u041A\u043E\u043D\u0441\u0442\u0440\u0443\u043A\u0442\u043E\u0440]",
+              "DocumentMoniker": "H:\\\u0423\u041F 02.01\\\u041F\u0420\u041E\u0413\u0420\u0410\u041C\u041C\u0410\\MosaicManagementSystem\\MosaicManagementSystem\\Forms\\OrderEditForm.cs",
+              "RelativeDocumentMoniker": "MosaicManagementSystem\\Forms\\OrderEditForm.cs",
+              "ToolTip": "H:\\\u0423\u041F 02.01\\\u041F\u0420\u041E\u0413\u0420\u0410\u041C\u041C\u0410\\MosaicManagementSystem\\MosaicManagementSystem\\Forms\\OrderEditForm.cs [\u041A\u043E\u043D\u0441\u0442\u0440\u0443\u043A\u0442\u043E\u0440]",
+              "RelativeToolTip": "MosaicManagementSystem\\Forms\\OrderEditForm.cs [\u041A\u043E\u043D\u0441\u0442\u0440\u0443\u043A\u0442\u043E\u0440]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-17T10:30:33.686Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 30,
+              "Title": "MaterialSuppliersForm.cs [\u041A\u043E\u043D\u0441\u0442\u0440\u0443\u043A\u0442\u043E\u0440]",
+              "DocumentMoniker": "H:\\\u0423\u041F 02.01\\\u041F\u0420\u041E\u0413\u0420\u0410\u041C\u041C\u0410\\MosaicManagementSystem\\MosaicManagementSystem\\Forms\\MaterialSuppliersForm.cs",
+              "RelativeDocumentMoniker": "MosaicManagementSystem\\Forms\\MaterialSuppliersForm.cs",
+              "ToolTip": "H:\\\u0423\u041F 02.01\\\u041F\u0420\u041E\u0413\u0420\u0410\u041C\u041C\u0410\\MosaicManagementSystem\\MosaicManagementSystem\\Forms\\MaterialSuppliersForm.cs [\u041A\u043E\u043D\u0441\u0442\u0440\u0443\u043A\u0442\u043E\u0440]",
+              "RelativeToolTip": "MosaicManagementSystem\\Forms\\MaterialSuppliersForm.cs [\u041A\u043E\u043D\u0441\u0442\u0440\u0443\u043A\u0442\u043E\u0440]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-17T12:04:49.552Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 31,
+              "Title": "MaterialsForm.cs [\u041A\u043E\u043D\u0441\u0442\u0440\u0443\u043A\u0442\u043E\u0440]",
+              "DocumentMoniker": "H:\\\u0423\u041F 02.01\\\u041F\u0420\u041E\u0413\u0420\u0410\u041C\u041C\u0410\\MosaicManagementSystem\\MosaicManagementSystem\\Forms\\MaterialsForm.cs",
+              "RelativeDocumentMoniker": "MosaicManagementSystem\\Forms\\MaterialsForm.cs",
+              "ToolTip": "H:\\\u0423\u041F 02.01\\\u041F\u0420\u041E\u0413\u0420\u0410\u041C\u041C\u0410\\MosaicManagementSystem\\MosaicManagementSystem\\Forms\\MaterialsForm.cs [\u041A\u043E\u043D\u0441\u0442\u0440\u0443\u043A\u0442\u043E\u0440]",
+              "RelativeToolTip": "MosaicManagementSystem\\Forms\\MaterialsForm.cs [\u041A\u043E\u043D\u0441\u0442\u0440\u0443\u043A\u0442\u043E\u0440]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-17T07:57:04.975Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 32,
+              "Title": "MaterialEditForm.cs [\u041A\u043E\u043D\u0441\u0442\u0440\u0443\u043A\u0442\u043E\u0440]",
+              "DocumentMoniker": "H:\\\u0423\u041F 02.01\\\u041F\u0420\u041E\u0413\u0420\u0410\u041C\u041C\u0410\\MosaicManagementSystem\\MosaicManagementSystem\\Forms\\MaterialEditForm.cs",
+              "RelativeDocumentMoniker": "MosaicManagementSystem\\Forms\\MaterialEditForm.cs",
+              "ToolTip": "H:\\\u0423\u041F 02.01\\\u041F\u0420\u041E\u0413\u0420\u0410\u041C\u041C\u0410\\MosaicManagementSystem\\MosaicManagementSystem\\Forms\\MaterialEditForm.cs [\u041A\u043E\u043D\u0441\u0442\u0440\u0443\u043A\u0442\u043E\u0440]",
+              "RelativeToolTip": "MosaicManagementSystem\\Forms\\MaterialEditForm.cs [\u041A\u043E\u043D\u0441\u0442\u0440\u0443\u043A\u0442\u043E\u0440]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-17T08:19:04.563Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 33,
+              "Title": "EmployeesForm.cs [\u041A\u043E\u043D\u0441\u0442\u0440\u0443\u043A\u0442\u043E\u0440]",
+              "DocumentMoniker": "H:\\\u0423\u041F 02.01\\\u041F\u0420\u041E\u0413\u0420\u0410\u041C\u041C\u0410\\MosaicManagementSystem\\MosaicManagementSystem\\Forms\\EmployeesForm.cs",
+              "RelativeDocumentMoniker": "MosaicManagementSystem\\Forms\\EmployeesForm.cs",
+              "ToolTip": "H:\\\u0423\u041F 02.01\\\u041F\u0420\u041E\u0413\u0420\u0410\u041C\u041C\u0410\\MosaicManagementSystem\\MosaicManagementSystem\\Forms\\EmployeesForm.cs [\u041A\u043E\u043D\u0441\u0442\u0440\u0443\u043A\u0442\u043E\u0440]",
+              "RelativeToolTip": "MosaicManagementSystem\\Forms\\EmployeesForm.cs [\u041A\u043E\u043D\u0441\u0442\u0440\u0443\u043A\u0442\u043E\u0440]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-17T09:53:48.422Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 34,
+              "Title": "EmployeeEditForm.cs [\u041A\u043E\u043D\u0441\u0442\u0440\u0443\u043A\u0442\u043E\u0440]",
+              "DocumentMoniker": "H:\\\u0423\u041F 02.01\\\u041F\u0420\u041E\u0413\u0420\u0410\u041C\u041C\u0410\\MosaicManagementSystem\\MosaicManagementSystem\\Forms\\EmployeeEditForm.cs",
+              "RelativeDocumentMoniker": "MosaicManagementSystem\\Forms\\EmployeeEditForm.cs",
+              "ToolTip": "H:\\\u0423\u041F 02.01\\\u041F\u0420\u041E\u0413\u0420\u0410\u041C\u041C\u0410\\MosaicManagementSystem\\MosaicManagementSystem\\Forms\\EmployeeEditForm.cs [\u041A\u043E\u043D\u0441\u0442\u0440\u0443\u043A\u0442\u043E\u0440]",
+              "RelativeToolTip": "MosaicManagementSystem\\Forms\\EmployeeEditForm.cs [\u041A\u043E\u043D\u0441\u0442\u0440\u0443\u043A\u0442\u043E\u0440]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-17T09:59:47.796Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 35,
+              "Title": "EmployeesForm.cs",
+              "DocumentMoniker": "H:\\\u0423\u041F 02.01\\\u041F\u0420\u041E\u0413\u0420\u0410\u041C\u041C\u0410\\MosaicManagementSystem\\MosaicManagementSystem\\Forms\\EmployeesForm.cs",
+              "RelativeDocumentMoniker": "MosaicManagementSystem\\Forms\\EmployeesForm.cs",
+              "ToolTip": "H:\\\u0423\u041F 02.01\\\u041F\u0420\u041E\u0413\u0420\u0410\u041C\u041C\u0410\\MosaicManagementSystem\\MosaicManagementSystem\\Forms\\EmployeesForm.cs",
+              "RelativeToolTip": "MosaicManagementSystem\\Forms\\EmployeesForm.cs",
+              "ViewState": "AgIAAFwAAAAAAAAAAADwv2AAAAA2AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-17T09:53:49.736Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 36,
+              "Title": "EmployeesForm.Designer.cs",
+              "DocumentMoniker": "H:\\\u0423\u041F 02.01\\\u041F\u0420\u041E\u0413\u0420\u0410\u041C\u041C\u0410\\MosaicManagementSystem\\MosaicManagementSystem\\Forms\\EmployeesForm.Designer.cs",
+              "RelativeDocumentMoniker": "MosaicManagementSystem\\Forms\\EmployeesForm.Designer.cs",
+              "ToolTip": "H:\\\u0423\u041F 02.01\\\u041F\u0420\u041E\u0413\u0420\u0410\u041C\u041C\u0410\\MosaicManagementSystem\\MosaicManagementSystem\\Forms\\EmployeesForm.Designer.cs",
+              "RelativeToolTip": "MosaicManagementSystem\\Forms\\EmployeesForm.Designer.cs",
+              "ViewState": "AgIAAJQAAAAAAAAAAAAiwJwAAAAPAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-17T09:53:54.123Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 37,
+              "Title": "Program.cs",
+              "DocumentMoniker": "H:\\\u0423\u041F 02.01\\\u041F\u0420\u041E\u0413\u0420\u0410\u041C\u041C\u0410\\MosaicManagementSystem\\MosaicManagementSystem\\Program.cs",
+              "RelativeDocumentMoniker": "MosaicManagementSystem\\Program.cs",
+              "ToolTip": "H:\\\u0423\u041F 02.01\\\u041F\u0420\u041E\u0413\u0420\u0410\u041C\u041C\u0410\\MosaicManagementSystem\\MosaicManagementSystem\\Program.cs",
+              "RelativeToolTip": "MosaicManagementSystem\\Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABoAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-17T08:03:58.203Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 38,
+              "Title": "SupplierEditForm.cs",
+              "DocumentMoniker": "H:\\\u0423\u041F 02.01\\\u041F\u0420\u041E\u0413\u0420\u0410\u041C\u041C\u0410\\MosaicManagementSystem\\MosaicManagementSystem\\Forms\\SupplierEditForm.cs",
+              "RelativeDocumentMoniker": "MosaicManagementSystem\\Forms\\SupplierEditForm.cs",
+              "ToolTip": "H:\\\u0423\u041F 02.01\\\u041F\u0420\u041E\u0413\u0420\u0410\u041C\u041C\u0410\\MosaicManagementSystem\\MosaicManagementSystem\\Forms\\SupplierEditForm.cs",
+              "RelativeToolTip": "MosaicManagementSystem\\Forms\\SupplierEditForm.cs",
+              "ViewState": "AgIAAIUAAAAAAAAAAAAkwKsAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-17T10:00:35.698Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 39,
+              "Title": "ReportsForm.cs",
+              "DocumentMoniker": "H:\\\u0423\u041F 02.01\\\u041F\u0420\u041E\u0413\u0420\u0410\u041C\u041C\u0410\\MosaicManagementSystem\\MosaicManagementSystem\\Forms\\ReportsForm.cs",
+              "RelativeDocumentMoniker": "MosaicManagementSystem\\Forms\\ReportsForm.cs",
+              "ToolTip": "H:\\\u0423\u041F 02.01\\\u041F\u0420\u041E\u0413\u0420\u0410\u041C\u041C\u0410\\MosaicManagementSystem\\MosaicManagementSystem\\Forms\\ReportsForm.cs",
+              "RelativeToolTip": "MosaicManagementSystem\\Forms\\ReportsForm.cs",
+              "ViewState": "AgIAAG0AAAAAAAAAAAAYwJIAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-17T09:55:04.189Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 40,
+              "Title": "ProductionTaskForm.cs",
+              "DocumentMoniker": "H:\\\u0423\u041F 02.01\\\u041F\u0420\u041E\u0413\u0420\u0410\u041C\u041C\u0410\\MosaicManagementSystem\\MosaicManagementSystem\\Forms\\ProductionTaskForm.cs",
+              "RelativeDocumentMoniker": "MosaicManagementSystem\\Forms\\ProductionTaskForm.cs",
+              "ToolTip": "H:\\\u0423\u041F 02.01\\\u041F\u0420\u041E\u0413\u0420\u0410\u041C\u041C\u0410\\MosaicManagementSystem\\MosaicManagementSystem\\Forms\\ProductionTaskForm.cs",
+              "RelativeToolTip": "MosaicManagementSystem\\Forms\\ProductionTaskForm.cs",
+              "ViewState": "AgIAALUAAAAAAAAAAAAkwNsAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-17T10:01:08.758Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 41,
+              "Title": "OrdersForm.Designer.cs",
+              "DocumentMoniker": "H:\\\u0423\u041F 02.01\\\u041F\u0420\u041E\u0413\u0420\u0410\u041C\u041C\u0410\\MosaicManagementSystem\\MosaicManagementSystem\\Forms\\OrdersForm.Designer.cs",
+              "RelativeDocumentMoniker": "MosaicManagementSystem\\Forms\\OrdersForm.Designer.cs",
+              "ToolTip": "H:\\\u0423\u041F 02.01\\\u041F\u0420\u041E\u0413\u0420\u0410\u041C\u041C\u0410\\MosaicManagementSystem\\MosaicManagementSystem\\Forms\\OrdersForm.Designer.cs",
+              "RelativeToolTip": "MosaicManagementSystem\\Forms\\OrdersForm.Designer.cs",
+              "ViewState": "AgIAAA0AAAAAAAAAAAAYwBgAAAAIAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-17T08:00:23.197Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 42,
+              "Title": "ProductionForm.cs",
+              "DocumentMoniker": "H:\\\u0423\u041F 02.01\\\u041F\u0420\u041E\u0413\u0420\u0410\u041C\u041C\u0410\\MosaicManagementSystem\\MosaicManagementSystem\\Forms\\ProductionForm.cs",
+              "RelativeDocumentMoniker": "MosaicManagementSystem\\Forms\\ProductionForm.cs",
+              "ToolTip": "H:\\\u0423\u041F 02.01\\\u041F\u0420\u041E\u0413\u0420\u0410\u041C\u041C\u0410\\MosaicManagementSystem\\MosaicManagementSystem\\Forms\\ProductionForm.cs",
+              "RelativeToolTip": "MosaicManagementSystem\\Forms\\ProductionForm.cs",
+              "ViewState": "AgIAAHIAAAAAAAAAAAAkwJgAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-17T09:54:48.742Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 43,
+              "Title": "OrdersForm.cs",
+              "DocumentMoniker": "H:\\\u0423\u041F 02.01\\\u041F\u0420\u041E\u0413\u0420\u0410\u041C\u041C\u0410\\MosaicManagementSystem\\MosaicManagementSystem\\Forms\\OrdersForm.cs",
+              "RelativeDocumentMoniker": "MosaicManagementSystem\\Forms\\OrdersForm.cs",
+              "ToolTip": "H:\\\u0423\u041F 02.01\\\u041F\u0420\u041E\u0413\u0420\u0410\u041C\u041C\u0410\\MosaicManagementSystem\\MosaicManagementSystem\\Forms\\OrdersForm.cs",
+              "RelativeToolTip": "MosaicManagementSystem\\Forms\\OrdersForm.cs",
+              "ViewState": "AgIAAJQAAAAAAAAAAAAAwLgAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-17T07:56:48.349Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 44,
+              "Title": "MaterialSuppliersForm.cs",
+              "DocumentMoniker": "H:\\\u0423\u041F 02.01\\\u041F\u0420\u041E\u0413\u0420\u0410\u041C\u041C\u0410\\MosaicManagementSystem\\MosaicManagementSystem\\Forms\\MaterialSuppliersForm.cs",
+              "RelativeDocumentMoniker": "MosaicManagementSystem\\Forms\\MaterialSuppliersForm.cs",
+              "ToolTip": "H:\\\u0423\u041F 02.01\\\u041F\u0420\u041E\u0413\u0420\u0410\u041C\u041C\u0410\\MosaicManagementSystem\\MosaicManagementSystem\\Forms\\MaterialSuppliersForm.cs",
+              "RelativeToolTip": "MosaicManagementSystem\\Forms\\MaterialSuppliersForm.cs",
+              "ViewState": "AgIAAFIAAAAAAAAAAAAYwHcAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-17T12:04:51.506Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 45,
+              "Title": "MaterialsForm.cs",
+              "DocumentMoniker": "H:\\\u0423\u041F 02.01\\\u041F\u0420\u041E\u0413\u0420\u0410\u041C\u041C\u0410\\MosaicManagementSystem\\MosaicManagementSystem\\Forms\\MaterialsForm.cs",
+              "RelativeDocumentMoniker": "MosaicManagementSystem\\Forms\\MaterialsForm.cs",
+              "ToolTip": "H:\\\u0423\u041F 02.01\\\u041F\u0420\u041E\u0413\u0420\u0410\u041C\u041C\u0410\\MosaicManagementSystem\\MosaicManagementSystem\\Forms\\MaterialsForm.cs",
+              "RelativeToolTip": "MosaicManagementSystem\\Forms\\MaterialsForm.cs",
+              "ViewState": "AgIAALIAAAAAAAAAAAAAwNYAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-17T07:57:08.374Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 46,
+              "Title": "OrderEditForm.Designer.cs",
+              "DocumentMoniker": "H:\\\u0423\u041F 02.01\\\u041F\u0420\u041E\u0413\u0420\u0410\u041C\u041C\u0410\\MosaicManagementSystem\\MosaicManagementSystem\\Forms\\OrderEditForm.Designer.cs",
+              "RelativeDocumentMoniker": "MosaicManagementSystem\\Forms\\OrderEditForm.Designer.cs",
+              "ToolTip": "H:\\\u0423\u041F 02.01\\\u041F\u0420\u041E\u0413\u0420\u0410\u041C\u041C\u0410\\MosaicManagementSystem\\MosaicManagementSystem\\Forms\\OrderEditForm.Designer.cs",
+              "RelativeToolTip": "MosaicManagementSystem\\Forms\\OrderEditForm.Designer.cs",
+              "ViewState": "AgIAADMAAAAAAAAAAAAcwDQAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-17T10:30:43.074Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 47,
+              "Title": "MaterialEditForm.cs",
+              "DocumentMoniker": "H:\\\u0423\u041F 02.01\\\u041F\u0420\u041E\u0413\u0420\u0410\u041C\u041C\u0410\\MosaicManagementSystem\\MosaicManagementSystem\\Forms\\MaterialEditForm.cs",
+              "RelativeDocumentMoniker": "MosaicManagementSystem\\Forms\\MaterialEditForm.cs",
+              "ToolTip": "H:\\\u0423\u041F 02.01\\\u041F\u0420\u041E\u0413\u0420\u0410\u041C\u041C\u0410\\MosaicManagementSystem\\MosaicManagementSystem\\Forms\\MaterialEditForm.cs",
+              "RelativeToolTip": "MosaicManagementSystem\\Forms\\MaterialEditForm.cs",
+              "ViewState": "AgIAAJEAAAAAAAAAAAAYwLYAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-17T08:19:11.189Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 48,
+              "Title": "MainForm.cs",
+              "DocumentMoniker": "H:\\\u0423\u041F 02.01\\\u041F\u0420\u041E\u0413\u0420\u0410\u041C\u041C\u0410\\MosaicManagementSystem\\MosaicManagementSystem\\Forms\\MainForm.cs",
+              "RelativeDocumentMoniker": "MosaicManagementSystem\\Forms\\MainForm.cs",
+              "ToolTip": "H:\\\u0423\u041F 02.01\\\u041F\u0420\u041E\u0413\u0420\u0410\u041C\u041C\u0410\\MosaicManagementSystem\\MosaicManagementSystem\\Forms\\MainForm.cs",
+              "RelativeToolTip": "MosaicManagementSystem\\Forms\\MainForm.cs",
+              "ViewState": "AgIAAEsAAAAAAAAAAAA8wG8AAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-17T07:47:08.315Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 49,
+              "Title": "EmployeeEditForm.cs",
+              "DocumentMoniker": "H:\\\u0423\u041F 02.01\\\u041F\u0420\u041E\u0413\u0420\u0410\u041C\u041C\u0410\\MosaicManagementSystem\\MosaicManagementSystem\\Forms\\EmployeeEditForm.cs",
+              "RelativeDocumentMoniker": "MosaicManagementSystem\\Forms\\EmployeeEditForm.cs",
+              "ToolTip": "H:\\\u0423\u041F 02.01\\\u041F\u0420\u041E\u0413\u0420\u0410\u041C\u041C\u0410\\MosaicManagementSystem\\MosaicManagementSystem\\Forms\\EmployeeEditForm.cs",
+              "RelativeToolTip": "MosaicManagementSystem\\Forms\\EmployeeEditForm.cs",
+              "ViewState": "AgIAAHIAAAAAAAAAAAAYwJcAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-17T09:59:50.456Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 50,
+              "Title": "MainForm.Designer.cs",
+              "DocumentMoniker": "H:\\\u0423\u041F 02.01\\\u041F\u0420\u041E\u0413\u0420\u0410\u041C\u041C\u0410\\MosaicManagementSystem\\MosaicManagementSystem\\Forms\\MainForm.Designer.cs",
+              "RelativeDocumentMoniker": "MosaicManagementSystem\\Forms\\MainForm.Designer.cs",
+              "ToolTip": "H:\\\u0423\u041F 02.01\\\u041F\u0420\u041E\u0413\u0420\u0410\u041C\u041C\u0410\\MosaicManagementSystem\\MosaicManagementSystem\\Forms\\MainForm.Designer.cs",
+              "RelativeToolTip": "MosaicManagementSystem\\Forms\\MainForm.Designer.cs",
+              "ViewState": "AgIAAIkAAAAAAAAAAAAkwJsAAAA2AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-17T07:57:24.102Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 52,
+              "Title": "MaterialSuppliersForm.Designer.cs",
+              "DocumentMoniker": "H:\\\u0423\u041F 02.01\\\u041F\u0420\u041E\u0413\u0420\u0410\u041C\u041C\u0410\\MosaicManagementSystem\\MosaicManagementSystem\\Forms\\MaterialSuppliersForm.Designer.cs",
+              "RelativeDocumentMoniker": "MosaicManagementSystem\\Forms\\MaterialSuppliersForm.Designer.cs",
+              "ToolTip": "H:\\\u0423\u041F 02.01\\\u041F\u0420\u041E\u0413\u0420\u0410\u041C\u041C\u0410\\MosaicManagementSystem\\MosaicManagementSystem\\Forms\\MaterialSuppliersForm.Designer.cs",
+              "RelativeToolTip": "MosaicManagementSystem\\Forms\\MaterialSuppliersForm.Designer.cs",
+              "ViewState": "AgIAAFEAAAAAAAAAAAAcwIQAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-17T12:05:00.441Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 51,
+              "Title": "MaterialsForm.Designer.cs",
+              "DocumentMoniker": "H:\\\u0423\u041F 02.01\\\u041F\u0420\u041E\u0413\u0420\u0410\u041C\u041C\u0410\\MosaicManagementSystem\\MosaicManagementSystem\\Forms\\MaterialsForm.Designer.cs",
+              "RelativeDocumentMoniker": "MosaicManagementSystem\\Forms\\MaterialsForm.Designer.cs",
+              "ToolTip": "H:\\\u0423\u041F 02.01\\\u041F\u0420\u041E\u0413\u0420\u0410\u041C\u041C\u0410\\MosaicManagementSystem\\MosaicManagementSystem\\Forms\\MaterialsForm.Designer.cs",
+              "RelativeToolTip": "MosaicManagementSystem\\Forms\\MaterialsForm.Designer.cs",
+              "ViewState": "AgIAAI0AAAAAAAAAAAAcwKkAAAArAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-17T07:57:47.64Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 53,
+              "Title": "ProductionTaskForm.Designer.cs",
+              "DocumentMoniker": "H:\\\u0423\u041F 02.01\\\u041F\u0420\u041E\u0413\u0420\u0410\u041C\u041C\u0410\\MosaicManagementSystem\\MosaicManagementSystem\\Forms\\ProductionTaskForm.Designer.cs",
+              "RelativeDocumentMoniker": "MosaicManagementSystem\\Forms\\ProductionTaskForm.Designer.cs",
+              "ToolTip": "H:\\\u0423\u041F 02.01\\\u041F\u0420\u041E\u0413\u0420\u0410\u041C\u041C\u0410\\MosaicManagementSystem\\MosaicManagementSystem\\Forms\\ProductionTaskForm.Designer.cs",
+              "RelativeToolTip": "MosaicManagementSystem\\Forms\\ProductionTaskForm.Designer.cs",
+              "ViewState": "AgIAAJ0AAAAAAAAAAAAcwNAAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-17T10:01:15.14Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 54,
+              "Title": "SupplierEditForm.Designer.cs",
+              "DocumentMoniker": "H:\\\u0423\u041F 02.01\\\u041F\u0420\u041E\u0413\u0420\u0410\u041C\u041C\u0410\\MosaicManagementSystem\\MosaicManagementSystem\\Forms\\SupplierEditForm.Designer.cs",
+              "RelativeDocumentMoniker": "MosaicManagementSystem\\Forms\\SupplierEditForm.Designer.cs",
+              "ToolTip": "H:\\\u0423\u041F 02.01\\\u041F\u0420\u041E\u0413\u0420\u0410\u041C\u041C\u0410\\MosaicManagementSystem\\MosaicManagementSystem\\Forms\\SupplierEditForm.Designer.cs",
+              "RelativeToolTip": "MosaicManagementSystem\\Forms\\SupplierEditForm.Designer.cs",
+              "ViewState": "AgIAAGEAAAAAAAAAAAAcwJQAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-17T10:00:51.919Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 55,
+              "Title": "MaterialEditForm.Designer.cs",
+              "DocumentMoniker": "H:\\\u0423\u041F 02.01\\\u041F\u0420\u041E\u0413\u0420\u0410\u041C\u041C\u0410\\MosaicManagementSystem\\MosaicManagementSystem\\Forms\\MaterialEditForm.Designer.cs",
+              "RelativeDocumentMoniker": "MosaicManagementSystem\\Forms\\MaterialEditForm.Designer.cs",
+              "ToolTip": "H:\\\u0423\u041F 02.01\\\u041F\u0420\u041E\u0413\u0420\u0410\u041C\u041C\u0410\\MosaicManagementSystem\\MosaicManagementSystem\\Forms\\MaterialEditForm.Designer.cs",
+              "RelativeToolTip": "MosaicManagementSystem\\Forms\\MaterialEditForm.Designer.cs",
+              "ViewState": "AgIAAJQAAAAAAAAAAAAcwMcAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-17T10:30:18.923Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 56,
+              "Title": "EmployeeEditForm.Designer.cs",
+              "DocumentMoniker": "H:\\\u0423\u041F 02.01\\\u041F\u0420\u041E\u0413\u0420\u0410\u041C\u041C\u0410\\MosaicManagementSystem\\MosaicManagementSystem\\Forms\\EmployeeEditForm.Designer.cs",
+              "RelativeDocumentMoniker": "MosaicManagementSystem\\Forms\\EmployeeEditForm.Designer.cs",
+              "ToolTip": "H:\\\u0423\u041F 02.01\\\u041F\u0420\u041E\u0413\u0420\u0410\u041C\u041C\u0410\\MosaicManagementSystem\\MosaicManagementSystem\\Forms\\EmployeeEditForm.Designer.cs",
+              "RelativeToolTip": "MosaicManagementSystem\\Forms\\EmployeeEditForm.Designer.cs",
+              "ViewState": "AgIAAGIAAAAAAAAAAAAcwJUAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-17T09:59:55.843Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 57,
+              "Title": "ReportsForm.Designer.cs",
+              "DocumentMoniker": "H:\\\u0423\u041F 02.01\\\u041F\u0420\u041E\u0413\u0420\u0410\u041C\u041C\u0410\\MosaicManagementSystem\\MosaicManagementSystem\\Forms\\ReportsForm.Designer.cs",
+              "RelativeDocumentMoniker": "MosaicManagementSystem\\Forms\\ReportsForm.Designer.cs",
+              "ToolTip": "H:\\\u0423\u041F 02.01\\\u041F\u0420\u041E\u0413\u0420\u0410\u041C\u041C\u0410\\MosaicManagementSystem\\MosaicManagementSystem\\Forms\\ReportsForm.Designer.cs",
+              "RelativeToolTip": "MosaicManagementSystem\\Forms\\ReportsForm.Designer.cs",
+              "ViewState": "AgIAAJcAAAAAAAAAAAAcwMIAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-17T09:55:32.296Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 58,
+              "Title": "ProductionForm.Designer.cs",
+              "DocumentMoniker": "H:\\\u0423\u041F 02.01\\\u041F\u0420\u041E\u0413\u0420\u0410\u041C\u041C\u0410\\MosaicManagementSystem\\MosaicManagementSystem\\Forms\\ProductionForm.Designer.cs",
+              "RelativeDocumentMoniker": "MosaicManagementSystem\\Forms\\ProductionForm.Designer.cs",
+              "ToolTip": "H:\\\u0423\u041F 02.01\\\u041F\u0420\u041E\u0413\u0420\u0410\u041C\u041C\u0410\\MosaicManagementSystem\\MosaicManagementSystem\\Forms\\ProductionForm.Designer.cs",
+              "RelativeToolTip": "MosaicManagementSystem\\Forms\\ProductionForm.Designer.cs",
+              "ViewState": "AgIAAFwAAAAAAAAAAAAcwIcAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-17T09:55:25.48Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
